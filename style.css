@@ -1,0 +1,147 @@
+:root {
+  --pink-main: #ff7eb9;
+  --pink-soft: #ffe4ef;
+  --pink-dark: #ff4f9a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(180deg, var(--pink-soft), #fff);
+  color: #333;
+  text-align: center;
+}
+
+.hero {
+  padding: 3rem 1rem;
+}
+
+.hero h1 {
+  font-family: "Pacifico", cursive;
+  font-size: 3rem;
+  color: var(--pink-dark);
+}
+
+.subtitle {
+  font-size: 1.2rem;
+}
+
+.details p {
+  margin: 0.2rem;
+}
+
+#countdown {
+  margin-top: 1rem;
+  font-size: 1.1rem;
+}
+
+.rsvp {
+  padding: 2rem;
+}
+
+input {
+  padding: 0.8rem;
+  border-radius: 999px;
+  border: 1px solid var(--pink-main);
+  width: 250px;
+  margin-bottom: 1rem;
+}
+
+button {
+  display: block;
+  margin: auto;
+  padding: 0.8rem 2rem;
+  border-radius: 999px;
+  border: none;
+  background: var(--pink-main);
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background: var(--pink-dark);
+}
+
+.dress-code {
+  padding: 2rem;
+}
+
+.dress-icons span {
+  font-size: 2rem;
+  margin: 0.5rem;
+}
+
+footer {
+  margin-top: 3rem;
+  padding: 1rem;
+  font-size: 0.9rem;
+}
+
+.credit {
+  font-size: 1rem;
+  opacity: 0.7;
+}
+
+.guest-list ul {
+  list-style: none;
+  padding: 0;
+}
+
+.guest-list li {
+  background: var(--pink-soft);
+  margin: 0.5rem auto;
+  padding: 0.8rem;
+  width: 200px;
+  border-radius: 999px;
+}
+
+/* Floating hearts background */
+.hearts::before {
+  content: "💖 💕 💗 💓 💞";
+  position: fixed;
+  top: 10px;
+  left: 0;
+  width: 100%;
+  opacity: 0.2;
+  animation: float 10s linear infinite;
+}
+
+@keyframes float {
+  from { transform: translateX(-100px); }
+  to { transform: translateX(100px); }
+}
+
+.remove-btn {
+  margin-left: 10px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: none;
+  background: #ff4f9a;
+  color: white;
+  font-size: 14px;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+}
+
+.remove-btn:hover {
+  background: #d83c7a;
+}
+
+#adminToggle {
+  margin-top: 1rem;
+  background: transparent;
+  color: #ff4f9a;
+  border: none;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
